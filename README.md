@@ -1,20 +1,30 @@
-# FloatAnimationJetpackCompose
+# Floating Action Button Menu in Jetpack Compose
 
-FloatAnimationJetpackCompose is a simple Android app showcasing an animated menu using Jetpack Compose.
+<p>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose"></a>
+  <img src="https://img.shields.io/badge/min_SDK-24-3DDC84?logo=android&amp;logoColor=white" alt="Minimum SDK 24">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ardakazanci/FloatAnimationJetpackCompose?color=blue" alt="License"></a>
+  <a href="https://github.com/sponsors/ardakazanci"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=white" alt="Sponsor on GitHub"></a>
+  <a href="https://buymeacoffee.com/ardakazanci"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&amp;logoColor=000000" alt="Support on Buy Me a Coffee"></a>
+</p>
 
-## Overview
+A floating action button that opens a full-screen menu, with items that spring into place.
 
-This app demonstrates how to create a floating animated menu using Jetpack Compose, the modern toolkit for building native Android UI. The animated menu adds a touch of interactivity and enhances the user experience of your app.
+<img src="docs/preview.webp" width="280" alt="Menu items springing into place after the button is tapped">
 
-## Features
+## How it works
 
-- Floating animated menu
-- Smooth animation transitions
-- Modern UI built with Jetpack Compose
+- `updateTransition` animates the size and alpha of the menu background together.
+- `Animatable` with a low-stiffness spring scales the items as they appear.
+- `AnimatedVisibility` shows and hides the menu.
 
-## Installation
+## Run it
 
-Clone the repository and open the project in Android Studio Arctic Fox (or newer) to run the app on your local machine.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later.
 
-```bash
-git clone https://github.com/ardakazanci/FloatAnimationJetpackCompose.git
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/circularfloat/MainActivity.kt).
+
+## License
+
+[MIT](LICENSE)
